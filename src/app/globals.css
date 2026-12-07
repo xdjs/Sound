@@ -1,26 +1,41 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Sound, 2023: light theme only, measured from the archived site. */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-inter);
+  --font-title: var(--font-title-face);
+  --font-mono: var(--font-mono-face);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-base-50: #fafafa;
+  --color-base-100: #f7f7f7;
+  --color-base-200: #f5f5f5;
+  --color-base-300: #e6e6e6;
+  --color-base-400: #a3a3a3;
+  --color-base-500: #737373;
+  --color-base-600: #404040;
+  --color-base-700: #333333;
+  --color-base-800: #1f1f1f;
+  --color-base-900: #0f0f0f;
+  --color-ink: #0e1213;
+  --color-line: #e5e5e5;
+  --color-hairline: #f0f0f0;
+  --color-up: #34d399;
+  --color-down: #ef4444;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #262626;
+  font-family: var(--font-sans), sans-serif;
+}
+
+.collect-gradient {
+  background: linear-gradient(90deg, #fb7085 1.83%, #eb5cbb 50.07%, #d945ef 96.34%);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
