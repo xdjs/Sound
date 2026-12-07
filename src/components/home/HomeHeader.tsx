@@ -1,6 +1,5 @@
-import Icon from "@/components/shell/Icon";
-import Wordmark from "@/components/shell/Wordmark";
-import { ICONS } from "@/lib/fixtures/icons";
+import HeroSearch from "@/components/shell/HeroSearch";
+import MobileTopBar from "@/components/shell/MobileTopBar";
 
 function Dashes({ className }: { className: string }) {
   return (
@@ -18,31 +17,9 @@ function Dashes({ className }: { className: string }) {
 export default function HomeHeader() {
   return (
     <div className="flex flex-col gap-3.5 md:gap-4">
-      {/* Mobile top bar */}
-      <div className="flex items-center justify-between md:hidden">
-        <Wordmark inverted />
-        <button aria-label="Menu" className="flex size-11 items-center justify-center">
-          <Icon d={ICONS.menu} size={22} stroke="#FFF" strokeWidth={2} />
-        </button>
-      </div>
+      <MobileTopBar inverted />
 
-      {/* Desktop search */}
-      <div className="hidden gap-3 md:flex">
-        <label className="flex flex-1">
-          <span className="sr-only">Search</span>
-          <input
-            placeholder="Search for anything"
-            className="h-10 flex-1 rounded-md bg-white/25 px-[26px] text-sm text-white placeholder:text-white/85 focus:outline-none"
-          />
-        </label>
-        <a
-          href="#"
-          aria-label="Sign in"
-          className="flex size-10 flex-none items-center justify-center rounded-md bg-base-200"
-        >
-          <Icon d={ICONS.user} stroke="#262626" />
-        </a>
-      </div>
+      <HeroSearch />
 
       <div className="flex flex-col items-center gap-3.5 md:flex-row md:flex-wrap md:justify-between md:gap-3">
         <p className="text-center text-[15px] text-[#E5E5E5] md:text-left md:text-sm md:text-white/75">
