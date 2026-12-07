@@ -7,7 +7,7 @@ const TABS = [
   { label: "Feed", href: "#", d: ICONS.feed },
   { label: "Search", href: "#", d: ICONS.search },
   { label: "Charts", href: ROUTES.charts, d: ICONS.charts },
-  { label: "Sign In", href: "#", d: ICONS.user },
+  { label: "Profile", href: ROUTES.collector, d: ICONS.user },
 ];
 
 export default function MobileTabBar() {
